@@ -3,7 +3,7 @@
 
 <p align="center"> ──────────────────── </p>
 
-<p align="center"> $\textsf{{\color{#ff0015}20 }{\color{#de0012}yr}{\color{#b8000f}s }{\color{#9c000d}old}}$ , $\textsf{{\color{#ff0015}H}{\color{#de0012}e}{\color{#b8000f}/}{\color{#9c000d}it}}$ , $\textsf{{\color{#ff0015}S}{\color{#de0012}y}{\color{#b8000f}y}}$ , $\textsf{{\color{#ff0015}T}{\color{#de0012}k}{\color{#b8000f}n}}$ </p>
+<p align="center"> $\textsf{{\color{#ff0015}20 }{\color{#de0012}yr}{\color{#b8000f}s }{\color{#9c000d}old}}$ , $\textsf{{\color{#ff0015}H}{\color{#de0012}e}{\color{#b8000f}/}{\color{#9c000d}it}}$ , $\textsf{{\color{#ff0015}S}{\color{#de0012}y}{\color{#b8000f}s}}$ , $\textsf{{\color{#ff0015}T}{\color{#de0012}k}{\color{#b8000f}n}}$ </p>
 
 <p align="center"> $\textsf{{\color{#ff0015}Heavy }{\color{#de0012}Ang}{\color{#b8000f}er is}{\color{#9c000d}sues}}$ . $\textsf{{\color{#ff0015}Low}{\color{#de0012}-ish }{\color{#b8000f}empa}{\color{#9c000d}thy}}$ </p>
 
