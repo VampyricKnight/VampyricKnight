@@ -1,7 +1,7 @@
 <p align="center"> $\textsf{{\color{#ff0015}★𓏼 𝑳𝒐}{\color{#de0012}𝒏𝒆}{\color{#b8000f}𝒔𝒕}{\color{#9c000d}𝒂𝒓}}$ / $\textsf{{\color{#ff0015}𝑪}{\color{#de0012}𝒐}{\color{#b8000f}𝒍}{\color{#9c000d}𝒕 ﹒⟢}}$ </p>  
 <p align="center"> $\textsf{{\color{#ff0015}𝑶𝒓 }{\color{#de0012}𝑹𝒊}{\color{#b8000f}𝒄𝒉}{\color{#9c000d}𝒂𝒓𝒅}}$</p>
 
-<p align="center"> <img src="https://file.garden/Zm1w3fzejzDv1ezv/Bild_2025-07-12_150501208.png"> </p>
+<p align="center"> ──────────────────── </p>
 
 <p align="center"> $\textsf{{\color{#ff0015}20 }{\color{#de0012}ye}{\color{#b8000f}ars }{\color{#9c000d}old}}$ . $\textsf{{\color{#ff0015}H}{\color{#de0012}e}{\color{#b8000f}/}{\color{#9c000d}it}}$ . $\textsf{{\color{#ff0015}Sy}{\color{#de0012}st}{\color{#b8000f}e}{\color{#9c000d}m}}$ . $\textsf{{\color{#ff0015}Ta}{\color{#de0012}k}{\color{#b8000f}e}{\color{#9c000d}n}}$ </p>
 
