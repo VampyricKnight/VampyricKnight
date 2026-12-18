@@ -7,5 +7,5 @@
 <p align="center"> $\textsf{{\color{#ff0015}Check ma}{\color{#de0012}in or }{\color{#b8000f}bio for}{\color{#9c000d} more info}}$ </p>
 
 <p align="center">
-<img src="https://file.garden/Zm1w3fzejzDv1ezv/Unknown_3e.png">
+<img src="https://file.garden/Zm1w3fzejzDv1ezv/Unknown_3ee.png">
 </p>
