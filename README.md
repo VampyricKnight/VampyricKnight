@@ -1,4 +1,4 @@
-<p align="center"> $\textsf{{\color{#ff0015}♰︵ 𝑳𝒐}{\color{#de0012}𝒏𝒆}{\color{#b8000f}𝒔𝒕}{\color{#9c000d}𝒂𝒓}}$ / $\textsf{{\color{#ff0015}𝑪}{\color{#de0012}𝒐}{\color{#b8000f}𝒍}{\color{#9c000d}𝒕 ˊˎ-}}$ </p>  
+<p align="center"> $\textsf{{\color{#ff0015}♰︵ 𝑳𝒐}{\color{#de0012}𝒏𝒆}{\color{#b8000f}𝒔𝒕}{\color{#9c000d}𝒂𝒓}}$ / $\textsf{{\color{#ff0015}𝑪}{\color{#de0012}𝒐}{\color{#b8000f}𝒍}{\color{#9c000d}𝒕 ᯓ★}}$ </p>  
 <p align="center"> $\textsf{{\color{#ff0015}𝑶𝒓 }{\color{#de0012}𝑹𝒊}{\color{#b8000f}𝒄𝒉}{\color{#9c000d}𝒂𝒓𝒅}}$</p>
 
 <p align="center"> ──────────────────── </p>
